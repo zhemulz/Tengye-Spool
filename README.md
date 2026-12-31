@@ -13,6 +13,14 @@
 - Library：文字、形状、表达式、合成、预设与模板库；静态或 GIF 预览、播放开关、隐藏项目与文件夹、可定制资源路径。
 - 数据管理：全局色板等数据文件、素材库和预览目录可查看、打开、选择新位置，已有文件保留，项目色板仍保存在 AE 项目内。
 
+## 下载 v1.0.0
+
+- [安装包（Windows CEP）](https://github.com/zhemulz/Tengye-Spool/releases/download/v1.0.0/Tengye.Spool.v1.0.0.zip)
+- [完整可构建源码包](https://github.com/zhemulz/Tengye-Spool/releases/download/v1.0.0/Tengye.Spool.v1.0.0.source.zip)
+- [Release 说明与 SHA-256](https://github.com/zhemulz/Tengye-Spool/releases/tag/v1.0.0)
+
+请使用上述正式附件，而不是 GitHub 自动生成的 Source code ZIP。
+
 ## 安装
 
 Windows / After Effects 2025（CEP 12）实机开发及测试；其他版本未作完整兼容测试。支持 CEP 的 AE 2022+ 为兼容目标。
@@ -21,7 +29,7 @@ Windows / After Effects 2025（CEP 12）实机开发及测试；其他版本未�
 
 ## 归属与许可
 
-Tengye Spool 由 Tengye 制作。绑定功能内置 [Duik Ángela 17.1.21](https://github.com/RxLaboratory/Duik) 的 GPL-3.0-or-later 开源 API 与对应原版图标，原作者 Nicolas Dufresne、RxLaboratory 及贡献者。保留其版权、出处及源码，详见源码包中的 `LICENSE` 与第三方说明。Spool 的公开发行许可及下载包以正式发布文件为准。其他软件名称仅用于说明对应工作流；未包含其商业脚本源码或授权材料。
+Tengye Spool 由 Tengye 制作。绑定功能内置 [Duik Ángela 17.1.21](https://github.com/RxLaboratory/Duik) 的 GPL-3.0-or-later 开源 API 与对应原版图标，原作者 Nicolas Dufresne、RxLaboratory 及贡献者。保留其版权、出处及源码，详见源码包中的 `LICENSE` 与第三方说明。Spool 按 GPL-3.0-or-later 发布。其他软件名称仅用于说明对应工作流；未包含其商业脚本源码或授权材料。
 
 ## English
 
