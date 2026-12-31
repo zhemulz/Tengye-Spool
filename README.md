@@ -21,7 +21,7 @@ Windows / After Effects 2025（CEP 12）实机开发及测试；其他版本未�
 
 ## 归属与许可
 
-Tengye Spool 由 Tengye 制作。绑定功能内置 [Duik Ángela 17.1.21](https://github.com/RxLaboratory/Duik) 的 GPL-3.0-or-later 开源 API 与对应原版图标，原作者 Nicolas Dufresne、RxLaboratory 及贡献者。保留其版权、出处及源码，详见源码包中的 `LICENSE` 与第三方说明。Spool 按 GPL-3.0-or-later 发布。其他软件名称仅用于说明对应工作流；未包含其商业脚本源码或授权材料。
+Tengye Spool 由 Tengye 制作。绑定功能内置 [Duik Ángela 17.1.21](https://github.com/RxLaboratory/Duik) 的 GPL-3.0-or-later 开源 API 与对应原版图标，原作者 Nicolas Dufresne、RxLaboratory 及贡献者。保留其版权、出处及源码，详见源码包中的 `LICENSE` 与第三方说明。Spool 的公开发行许可及下载包以正式发布文件为准。其他软件名称仅用于说明对应工作流；未包含其商业脚本源码或授权材料。
 
 ## English
 
